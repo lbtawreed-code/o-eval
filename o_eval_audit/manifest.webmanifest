@@ -1,7 +1,7 @@
 {
-  "name": "IUL Academic Performance Dashboard",
-  "short_name": "IUL Eval",
-  "description": "Installable IUL evaluation and KPI alignment dashboard.",
+  "name": "التقديرات السنوية",
+  "short_name": "التقديرات",
+  "description": "Yearly evaluation and KPI alignment dashboard.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
@@ -16,13 +16,13 @@
   ],
   "icons": [
     {
-      "src": "/icons/icon-192.png",
+      "src": "/icons/LAF logo.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-512.png",
+      "src": "/icons/LAF logo.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
